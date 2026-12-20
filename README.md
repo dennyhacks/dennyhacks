@@ -16,10 +16,10 @@ Open to **data analyst and data science internships** in Coimbatore, Kochi or Ba
 
 ## Tech stack
 
-**Languages:** Python, SQL
-**Analysis and ML:** pandas, NumPy, scikit-learn, statistics
-**BI and visualization:** Tableau, Excel, Matplotlib, Seaborn, Streamlit
-**Tools:** Jupyter, Git · also React, Node.js and MongoDB
+- **Languages:** Python, SQL
+- **Analysis and ML:** pandas, NumPy, scikit-learn, statistics
+- **BI and visualization:** Tableau, Excel, Matplotlib, Seaborn, Streamlit
+- **Tools:** Jupyter, Git, plus React, Node.js and MongoDB for the web
 
 ## Education and certificates
 
