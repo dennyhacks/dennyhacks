@@ -1,6 +1,6 @@
 # Denny Mathew
 
-**Data Analyst** · Coimbatore, India · [LinkedIn](https://www.linkedin.com/in/denny-mathew-/) · [Email](mailto:dennymathew2930@gmail.com)
+**Data Analyst** · Coimbatore, India · [Portfolio](https://denny-mathew.vercel.app) · [LinkedIn](https://www.linkedin.com/in/denny-mathew-/) · [Email](mailto:dennymathew2930@gmail.com)
 
 Computer science student at Karunya Institute of Technology and Sciences (B.Tech CSE, 2024 to 2028). I turn messy data into clear answers with Python, SQL, dashboards and machine learning, and I came to data through web development and hackathons, so I like shipping things people can use.
 
